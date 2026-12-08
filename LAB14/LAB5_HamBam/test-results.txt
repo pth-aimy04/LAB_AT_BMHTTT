@@ -1,0 +1,24 @@
+=== LAB 5 TestRunner - Phan Thi Ai My, MSSV 1150080106, Lop 11CNPM2 ===
+PASS - MD5(abc) : 900150983cd24fb0d6963f7d28e17f72
+PASS - MD5("") : d41d8cd98f00b204e9800998ecf8427e
+PASS - SHA-1(abc) : a9993e364706816aba3e25717850c26c9cd0d89d
+PASS - SHA-256(abc) : ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+PASS - SHA-512(abc) bat dau ddaf35a193617aba, dai 128 : ddaf35a193617abacc417349ae20413112e6fa4e89a97ea20a9eeee64b55d39a2192992a274fc1a836ba3c23a3feebbd454d4423643ce80e2a9ac94fa54ca49f
+PASS - SHA-256(abd) khac hoan toan SHA-256(abc) : abc=ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad abd=a52d159f262b2c6ddb724a61840befc36eb30c88877a4030b65cbe86298449c9
+PASS - FileHash SHA-256(hopdong.txt) dai 64 : b4ec0e76b621ad4ac438ead1a74b56a6e9031f11ba59e92eb972d8792e68f21e
+PASS - FileHash verify MATCH (nguyen ven) : MATCH
+PASS - FileHash verify MISMATCH sau khi sua 10.000.000 -> 90.000.000 : MISMATCH
+PASS - FileHash verify MATCH sau khi sua lai : MATCH
+PASS - X.509 generate + verify chu ky (self-signed) : Subject=C=VN,ST=Ho Chi Minh,L=Ho Chi Minh,OU=Khoa CNTT,O=Truong Dai hoc,CN=lab5.local SigAlg=SHA256withRSA
+PASS - X.509 SigAlg SHA256withRSA, khoa RSA 2048 : SHA256withRSA / RSA
+PASS - X.509 luu lab5_certificate.pem.txt : /home/hatch/workspace/LAB_AT_BMHTTT/LAB14/LAB5_HamBam/lab5_certificate.pem.txt
+PASS - X.509 SHA-256 fingerprint dai 64 : 67152b1157ff4bdb810fcddab21957c29b66eac5d81ae1ad66c1d26da13c90b2
+PASS - HistoryDao.tryInsertCertificate khi chua ket noi : (Chưa kết nối SQL Server - chưa lưu lịch sử)
+PASS - HistoryDao.tryInsertDigest khi chua ket noi : (Chưa kết nối SQL Server - chưa lưu lịch sử)
+PASS - BCrypt hash 2 lan khac nhau, deu $2a$12$, dai 60 : $2a$12$..YVdrSyHQTKuzMy4KKzQefBs3n6tLjkGZ.jaVcWTgs4QXbB55IhO | $2a$12$UekFgAsjHfJZ6q/knt1N0OqVyTweDyTHWRZ38DQxHKHS42HrgSsja
+PASS - BCrypt verify dung = true : true
+PASS - BCrypt verify sai = false : false
+PASS - BCrypt mat khau <8 ky tu bi tu choi : IllegalArgumentException
+PASS - DbConfig.isReady() = false khi chua ket noi : false
+=== Ket qua: 21 PASS, 0 FAIL ===
+ALL TESTS PASSED
