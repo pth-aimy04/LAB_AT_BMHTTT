@@ -21,9 +21,5 @@ và lưu lịch sử vào SQL Server. Project Java 17 + Maven, package `week_05`
 
 TestRunner: 21 PASS, 0 FAIL. MD5("abc") = `900150983cd24fb0d6963f7d28e17f72`,
 SHA-256("abc") = `ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad`.
-File Hash: MATCH → sửa file → MISMATCH → sửa lại → MATCH.
 
-## Ghi chú
-
-MD5 / SHA-1 chỉ để học. SQL Server chạy trên máy Windows
 (`ADMIN-PC\SQLEXPRESS`, port 14333).
