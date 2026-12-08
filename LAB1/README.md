@@ -1,7 +1,9 @@
 
-**Họ và tên:** Phan Thị Ái My
- **MSSV:** 1150080106
-   **Lab 1:** Bắt gói tin Telnet - SSH
+- **Họ và tên:** Phan Thị Ái My
+-  **MSSV:** 1150080106
+   - **Lab 1:** Bắt gói tin Telnet - SSH
+- **YouTube:** [Phan Thị Ái My](https://www.youtube.com/@phanthiaimy7753)
+   
 
 
 
