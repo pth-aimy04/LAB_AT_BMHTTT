@@ -7,6 +7,7 @@
 -  lớp: 11CNPM2
 - Tên Lab: LAB 4 – Nmap
 - Phiên bản môi trường thực hành: Windows 10 VM + Metasploitable 2 + VMware Workstation + Nmap 7.991
+- YouTube: [Phan Thị Ái My](https://www.youtube.com/@phanthiaimy7753)
 
 
 ---
