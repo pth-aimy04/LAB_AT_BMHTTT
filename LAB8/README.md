@@ -3,6 +3,7 @@
 - Họ tên: Phan Thị Ái My
 - MSSV: 1150080106
 - Lớp: 11CNPM2
+- YouTube: [Phan Thị Ái My](https://www.youtube.com/@phanthiaimy7753)
 
 ## 1. Môi trường thực hành
 
