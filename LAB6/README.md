@@ -4,6 +4,7 @@ LAB 6 – Xác thực Active Directory và chính sách truy cập trên pfSense
 Lớp: 11CNPM2
 Tên: Phan Thị Ái My
 MSSV: 1150080106
+YouTube: [Phan Thị Ái My](https://www.youtube.com/@phanthiaimy7753)
 
 Môi trường thực hành
 
